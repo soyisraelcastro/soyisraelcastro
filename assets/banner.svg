@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-label="Israel Castro. Contador público y desarrollador.">
+  <defs>
+    <radialGradient id="glow" cx="82%" cy="20%" r="60%">
+      <stop offset="0" stop-color="#2563EB" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="10%" cy="110%" r="50%">
+      <stop offset="0" stop-color="#10B981" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="300" rx="16" fill="#0A1628"/>
+  <rect width="1280" height="300" rx="16" fill="url(#grid)"/>
+  <rect width="1280" height="300" rx="16" fill="url(#glow)"/>
+  <rect width="1280" height="300" rx="16" fill="url(#glow2)"/>
+  <g font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="72" y="128" fill="#FFFFFF" font-size="64" font-weight="700" letter-spacing="-1.5">Israel Castro</text>
+    <text x="74" y="176" fill="#CBD5E1" font-size="26" font-weight="400">Contador público y desarrollador</text>
+    <text x="74" y="234" fill="#34D399" font-size="18" font-family="'SF Mono', Menlo, Consolas, monospace">python · claude · mcp · cfdi · sat</text>
+  </g>
+  <g transform="translate(1040 92)" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.9">
+    <path d="M0 0h96a8 8 0 0 1 8 8v100a8 8 0 0 1-8 8H8a8 8 0 0 1-8-8V0z" stroke-opacity="0.5"/>
+    <path d="M20 30h64M20 50h64M20 70h40"/>
+    <path d="M62 92l10 10 22-24" stroke="#34D399"/>
+  </g>
+</svg>
