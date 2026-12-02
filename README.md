@@ -10,6 +10,8 @@ Contador público y desarrollador. Construyo herramientas en Python e IA para qu
 
 **[sat-dm](https://github.com/soyisraelcastro/sat-dm)** · Librería Python para el SAT: descarga masiva de CFDIs con e.firma, portal, procesador de XML, DIOT, calculadoras y listas 69/69-B.
 
+**[constata](https://github.com/soyisraelcastro/constata)** · Revisa los CFDI recibidos y te dice cuáles revisar primero y por qué: estatus en el SAT, listas 69 y 69-B, pago bancarizado y servicios especializados (REPSE). Entrega un semáforo por CFDI y un reporte en PDF.
+
 **[jueves-de-contadoria](https://github.com/soyisraelcastro/jueves-de-contadoria)** · Los prompts y archivos de cada live de Jueves de ContadorIA: IA aplicada a la contaduría, con datos ficticios para practicar.
 
 ### Últimos videos
