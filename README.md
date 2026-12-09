@@ -17,10 +17,10 @@ Contador público y desarrollador. Construyo herramientas en Python e IA para qu
 ### Últimos videos
 
 <!-- videos:inicio -->
-- [Mismo aguinaldo, dos retenciones: calcúlalo con IA (art. 96 vs. 174 LISR)](https://www.youtube.com/watch?v=dK35vi_O-p8) · 2026-12-04
+- [Deja de hacer maromas en Excel: automatiza el cálculo el ISR del aguinaldo con Claude](https://www.youtube.com/watch?v=E8MGNE2lkeE) · 2026-12-08
+- [Deja de sufrir en Excel: calcula el ISR del aguinaldo con Claude](https://www.youtube.com/watch?v=dK35vi_O-p8) · 2026-12-04
 - [Auditar cuotas obrero-patronales antes de pagar la emisión](https://www.youtube.com/watch?v=Vb9Nqre-JIc) · 2026-12-01
 - [El archivo que le prohíbe alucinar a Claude en auditorías](https://www.youtube.com/watch?v=VqBe5Emg63Y) · 2026-11-27
-- [El archivo que le prohíbe a la IA inventar leyes fiscales en tu despacho](https://www.youtube.com/watch?v=qOHUerA4I2c) · 2026-11-27
 <!-- videos:fin -->
 
 <p>
