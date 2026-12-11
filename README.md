@@ -17,10 +17,10 @@ Contador público y desarrollador. Construyo herramientas en Python e IA para qu
 ### Últimos videos
 
 <!-- videos:inicio -->
+- [Depósitos sin CFDI: concilia tu estado de cuenta con IA antes que el SAT](https://www.youtube.com/watch?v=Swj9tnJQG90) · 2026-12-10
+- [Por qué no debes pedirle cálculos de ISR directos a Claude](https://www.youtube.com/watch?v=RdvQRbetUmY) · 2026-12-10
 - [Deja de hacer maromas en Excel: automatiza el cálculo el ISR del aguinaldo con Claude](https://www.youtube.com/watch?v=E8MGNE2lkeE) · 2026-12-08
 - [Deja de sufrir en Excel: calcula el ISR del aguinaldo con Claude](https://www.youtube.com/watch?v=dK35vi_O-p8) · 2026-12-04
-- [Auditar cuotas obrero-patronales antes de pagar la emisión](https://www.youtube.com/watch?v=Vb9Nqre-JIc) · 2026-12-01
-- [El archivo que le prohíbe alucinar a Claude en auditorías](https://www.youtube.com/watch?v=VqBe5Emg63Y) · 2026-11-27
 <!-- videos:fin -->
 
 <p>
