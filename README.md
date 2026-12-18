@@ -17,10 +17,10 @@ Contador público y desarrollador. Construyo herramientas en Python e IA para qu
 ### Últimos videos
 
 <!-- videos:inicio -->
+- [Tu IA decide por ti: el archivo de criterios de tu despacho con Claude](https://www.youtube.com/watch?v=tzsxcUXk3bs) · 2026-12-18
+- [Emisión en directo de Israel Castro · IA para Contadores MX](https://www.youtube.com/watch?v=uDJltHSGkn4) · 2026-12-17
 - [Deja de conciliar bancos en Excel: este script audita tus depósitos en segundos](https://www.youtube.com/watch?v=Swj9tnJQG90) · 2026-12-11
 - [Por qué no debes pedirle cálculos de ISR directos a Claude](https://www.youtube.com/watch?v=RdvQRbetUmY) · 2026-12-10
-- [Deja de hacer maromas en Excel: automatiza el cálculo el ISR del aguinaldo con Claude](https://www.youtube.com/watch?v=E8MGNE2lkeE) · 2026-12-08
-- [Deja de sufrir en Excel: calcula el ISR del aguinaldo con Claude](https://www.youtube.com/watch?v=dK35vi_O-p8) · 2026-12-04
 <!-- videos:fin -->
 
 <p>
